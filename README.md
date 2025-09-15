@@ -85,4 +85,18 @@ mv old.txt new.txt
 mv file.txt docs/
 ```
 
+## 08) rm — Remove files
+**Purpose:** Deletes files or directories.  
+** Warning:** Use carefully, deletes permanently.
+
+**Flags:**
+- `-i` → interactive (confirm before delete)
+- `-r` → recursive (delete directories and contents)
+
+**Examples:**
+```bash
+rm -i file.txt
+rm -rf build/
+```
+
 
