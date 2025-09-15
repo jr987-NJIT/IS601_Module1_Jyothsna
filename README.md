@@ -151,4 +151,13 @@ git add README.md
 git add .
 ```
 
+## 14) git commit — Save snapshot
+**Purpose:** Records a snapshot of the staged changes into history.  
+**Why useful:** Creates permanent checkpoints you can revert to.
+
+**Example:**
+```bash
+git commit -m "docs: add new command section"
+```
+
 
