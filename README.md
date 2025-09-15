@@ -20,4 +20,15 @@ ls -la
 ls -lh /Applications
 ```
 
+## 02) cd — Change directory
+**Purpose:** Moves you from your current directory to another one.  
+**Why useful:** Lets you navigate the filesystem.
+
+**Examples:**
+```bash
+cd ~        # go to home directory
+cd ..       # go up one level
+cd -        # go back to the previous directory
+```
+
 
