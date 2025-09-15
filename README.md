@@ -53,4 +53,13 @@ mkdir project
 mkdir -p src/utils
 ```
 
+## 05) touch — Create empty file
+**Purpose:** Creates a new empty file or updates the timestamp of an existing one.  
+**Why useful:** Handy for quickly making test files.
+
+**Example:**
+```bash
+touch notes.txt
+```
+
 
