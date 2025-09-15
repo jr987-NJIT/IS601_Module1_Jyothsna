@@ -113,4 +113,14 @@ grep -n "main" README.md
 grep -R "init" .
 ```
 
+## 10) find — Locate files
+**Purpose:** Searches for files or directories in a directory tree.  
+**Why useful:** Helps find files when you don’t know their exact location.
+
+**Examples:**
+```bash
+find . -name "*.md"
+find /usr -type f -size +10M
+```
+
 
