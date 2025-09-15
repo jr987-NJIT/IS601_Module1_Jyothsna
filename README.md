@@ -62,4 +62,17 @@ mkdir -p src/utils
 touch notes.txt
 ```
 
+## 06) cp — Copy files and directories
+**Purpose:** Makes a copy of files or folders.  
+**Why useful:** Prevents accidental loss and allows duplication.
+
+**Flags:**
+- `-r` → copy directories recursively
+
+**Examples:**
+```bash
+cp file1.txt file2.txt
+cp -r src src_backup
+```
+
 
