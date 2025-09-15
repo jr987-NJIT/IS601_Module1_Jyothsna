@@ -40,4 +40,17 @@ cd -        # go back to the previous directory
 pwd
 ```
 
+## 04) mkdir — Make directory
+**Purpose:** Creates one or more new directories.  
+**Why useful:** Needed when organizing projects or creating folders.
+
+**Flags:**
+- `-p` → create parent directories if they don’t exist
+
+**Examples:**
+```bash
+mkdir project
+mkdir -p src/utils
+```
+
 
