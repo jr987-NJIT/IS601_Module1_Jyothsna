@@ -75,4 +75,14 @@ cp file1.txt file2.txt
 cp -r src src_backup
 ```
 
+## 07) mv — Move or rename
+**Purpose:** Moves files to another location or renames them.  
+**Why useful:** Lets you reorganize your project or rename items.
+
+**Examples:**
+```bash
+mv old.txt new.txt
+mv file.txt docs/
+```
+
 
