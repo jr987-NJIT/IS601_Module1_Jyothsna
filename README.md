@@ -160,4 +160,18 @@ git add .
 git commit -m "docs: add new command section"
 ```
 
+## 15) git log — View history
+**Purpose:** Shows the commit history of the repository.  
+**Why useful:** Lets you review what changed and when.
+
+**Flags:**
+- `--oneline` → compact history
+- `--graph` → ASCII branch tree
+- `--decorate` → show refs (branches/tags)
+
+**Examples:**
+```bash
+git log --oneline
+git log --oneline --graph --decorate --all
+```
 
