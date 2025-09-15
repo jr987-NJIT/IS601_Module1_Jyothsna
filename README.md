@@ -132,4 +132,11 @@ find /usr -type f -size +10M
 git init -b main
 ```
 
+## 12) git status — Show working state
+**Purpose:** Displays what has changed in your project and what is staged.  
+**Why useful:** Keeps track of changes before committing.
 
+**Example:**
+```bash
+git status -sb
+```
