@@ -140,3 +140,15 @@ git init -b main
 ```bash
 git status -sb
 ```
+
+## 13) git add — Stage changes
+**Purpose:** Prepares changes to be committed.  
+**Why useful:** Selectively chooses which edits will be saved.
+
+**Examples:**
+```bash
+git add README.md
+git add .
+```
+
+
