@@ -123,4 +123,13 @@ find . -name "*.md"
 find /usr -type f -size +10M
 ```
 
+## 11) git init — Initialize repository
+**Purpose:** Creates a new Git repository in the current directory.  
+**Why useful:** First step in using Git to track changes.
+
+**Example:**
+```bash
+git init -b main
+```
+
 
