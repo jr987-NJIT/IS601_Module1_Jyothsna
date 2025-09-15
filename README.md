@@ -99,4 +99,18 @@ rm -i file.txt
 rm -rf build/
 ```
 
+## 09) grep — Search inside files
+**Purpose:** Searches text inside files using patterns.  
+**Why useful:** Quickly finds matches in logs or code.
+
+**Flags:**
+- `-n` → show line numbers
+- `-R` → search recursively through directories
+
+**Examples:**
+```bash
+grep -n "main" README.md
+grep -R "init" .
+```
+
 
