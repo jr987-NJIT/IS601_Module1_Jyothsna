@@ -31,4 +31,13 @@ cd ..       # go up one level
 cd -        # go back to the previous directory
 ```
 
+## 03) pwd — Print working directory
+**Purpose:** Displays the full absolute path of the current directory.  
+**Why useful:** Confirms exactly where you are in the filesystem.
+
+**Example:**
+```bash
+pwd
+```
+
 
